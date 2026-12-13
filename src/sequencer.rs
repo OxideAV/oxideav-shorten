@@ -946,7 +946,7 @@ pub fn select_predictor_with_qlpc(
 /// a successful return — this function does not maintain any state.
 ///
 /// Errors mirror the per-predictor writers: an over-cap energy or
-/// over-cap sample count surfaces the same [`EncodeError`] the
+/// over-cap sample count surfaces the same [`EncodeError`](crate::EncodeError) the
 /// underlying writer would.
 pub fn write_selected_block(
     writer: &mut BitWriter,

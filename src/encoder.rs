@@ -1059,7 +1059,7 @@ pub(crate) fn diff1_residuals(samples: &[i32], carry: &ChannelCarry) -> Vec<i64>
 ///   smallest natural choice; a smaller value than necessary still
 ///   encodes correctly (the svar prefix-zero count grows) but is
 ///   wasteful.
-/// * Provide the per-channel sample-history `carry`; [`carry.at(0)`]
+/// * Provide the per-channel sample-history `carry`; `carry.at(0)`
 ///   supplies the initial `s(t − 1)` seed. The mean estimator's state
 ///   is NOT consulted by the DIFF1 encoder (mean-invariant predictor).
 /// * Update the per-channel sample-history carry

@@ -181,8 +181,8 @@ impl ShortenStreamHeader {
     /// [`Self::sample_history_carry_len`]), and `H_meanblocks` (each
     /// channel's mean-estimator window). The spec pins no upper bound
     /// on any of them, so this method applies the implementation-side
-    /// safety caps [`MAX_CHANNELS`], [`MAX_LPC_ORDER`], and
-    /// [`MAX_MEANBLOCKS`] before the decoder allocates. Both the
+    /// safety caps `MAX_CHANNELS`, `MAX_LPC_ORDER`, and
+    /// `MAX_MEANBLOCKS` before the decoder allocates. Both the
     /// whole-stream driver ([`crate::decode_stream`]) and the streaming
     /// decoder ([`crate::StreamDecoder`]) call this immediately after
     /// parsing so a ~20-byte crafted header cannot force a multi-GB

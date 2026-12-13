@@ -417,7 +417,7 @@ impl PolyOrder {
 /// Errors:
 ///
 /// * [`Error::EnergyTooLarge`] — the encoded energy plus one exceeds
-///   the implementation cap [`MAX_RESIDUAL_WIDTH`].
+///   the implementation cap `MAX_RESIDUAL_WIDTH`.
 /// * [`Error::BlockTooLarge`] — `bs` exceeds the implementation
 ///   safety cap.
 /// * [`Error::SampleOverflow`] — a reconstructed sample fell outside
@@ -529,9 +529,9 @@ pub fn decode_diff_block(
 ///
 /// * [`Error::LpcOrderTooLarge`] — the per-block order exceeds the
 ///   carry length (the carry cannot supply the required history) or
-///   the implementation cap [`MAX_LPC_ORDER`].
+///   the implementation cap `MAX_LPC_ORDER`.
 /// * [`Error::EnergyTooLarge`] — the encoded energy plus one exceeds
-///   the implementation cap [`MAX_RESIDUAL_WIDTH`].
+///   the implementation cap `MAX_RESIDUAL_WIDTH`.
 /// * [`Error::BlockTooLarge`] — `bs` exceeds the implementation
 ///   safety cap.
 /// * [`Error::SampleOverflow`] — a reconstructed sample fell outside
