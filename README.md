@@ -4,8 +4,8 @@
 
 A pure-Rust Shorten (`.shn`) lossless audio codec for the
 [oxideav](https://github.com/OxideAV/oxideav) framework. Implemented
-from the in-tree clean-room specification at
-[`docs/audio/shorten/`](../../docs/audio/shorten/).
+from the clean-room specification in the separate reference checkout
+under `docs/audio/shorten/`.
 
 ## Capabilities
 
