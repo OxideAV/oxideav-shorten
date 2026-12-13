@@ -332,8 +332,8 @@ impl ShortenEncoder {
 
         let mut interleaved = Vec::with_capacity(per_channel * self.n_channels);
         for t in 0..per_channel {
-            for c in 0..self.n_channels {
-                interleaved.push(self.planes[c][t]);
+            for plane in &self.planes[..self.n_channels] {
+                interleaved.push(plane[t]);
             }
         }
 
